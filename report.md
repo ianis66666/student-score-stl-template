@@ -9,9 +9,7 @@
 
 GitHub Repository：
 
-> 請將以下網址改成實際的 Public GitHub repository 網址後再繳交：
-
-https://github.com/your-account/student-score-stl-template
+https://github.com/ianis66666/student-score-stl-template
 
 ---
 
@@ -210,10 +208,10 @@ Failed students: 1
 
 正式繳交時，GitHub repository 必須設定為 Public，並且需要在 Ecourse 繳交欄位貼上完整網址。本報告封面也需要寫出同一個 repo link。
 
-本專案建議的 GitHub repository 網址如下，實際繳交前請改成自己的 GitHub 帳號與 repository 名稱：
+本專案的 Public GitHub repository 網址如下：
 
 ```text
-https://github.com/your-account/student-score-stl-template
+https://github.com/ianis66666/student-score-stl-template
 ```
 
 專案根目錄包含三個主要檔案：

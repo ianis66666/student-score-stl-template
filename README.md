@@ -5,9 +5,7 @@
 
 ## GitHub Repository
 
-> 請將以下網址改成實際的 Public GitHub repository 網址後再繳交：
-
-https://github.com/your-account/student-score-stl-template
+https://github.com/ianis66666/student-score-stl-template
 
 ## 專案說明
 
